@@ -1,0 +1,16 @@
+# --- Core AI stack (no xformers) ---
+diffusers==0.28.1
+transformers==4.41.2
+accelerate==0.33.0
+safetensors==0.4.4
+huggingface-hub==0.24.5
+
+# --- Image/Video IO ---
+opencv-python==4.10.0.84
+Pillow==10.4.0
+
+# --- Utilities ---
+
+numpy>=1.26,<3
+peft==0.12.0   # LoRA適用用
+# torch は既存の 2.8.0+cu128 を使用（指定しない）
